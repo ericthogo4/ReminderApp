@@ -1,6 +1,6 @@
 # ReminderApp
 
-Reminder App is a free and quick app that enables users to set reminders for tasks using alarms and notifications. It is available offline.
+Reminder App is a free and quick app that enables users to set reminders for tasks using alarms and notifications. 
 <br>
 <p><img src="https://play-lh.googleusercontent.com/o38s0plmA7266NCu8i1c0JGG7U86665Ot8vSAglr66ad1L2dDIwEp3KTgKGh4lhSMy_T=w2560-h1440" width="480" height="800"> <br><br> <img src="https://play-lh.googleusercontent.com/SAHS-3VksVdXSeNaxQdN5MvlzyQIDa9pjSwC5q-gsuRNQQzk7i3g43oKR3Ex3Q6R8rA=w2560-h1440" width="480" height="800"></p>
 
